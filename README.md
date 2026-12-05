@@ -5,7 +5,6 @@
 
 
 
-- 🌱 I’m currently learning **React , Figma**
 
 - 👨‍💻 You can find all of my projects at [Harshwardhan's Portfolio](https://harshwardhan-singh.netlify.app/)
 
