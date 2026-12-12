@@ -29,8 +29,10 @@
 # 📊 GitHub Stats:
 
 
-![](https://github-readme-stats.vercel.app/api?username=harshcodesit&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=harshcodesit&theme=dark&hide_border=false)<br/>
+<p align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=harshcodesit&theme=dark&hide_border=true&include_all_commits=true&count_private=false" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=harshcodesit&theme=dark&hide_border=true" alt="GitHub Streak Stats" />
+</p>
 
 
 
@@ -46,24 +48,7 @@
 
 ![](./profile-3d-contrib/profile-night-green.svg)
 
-## GSSOC(24) Badges 🪶
-<div style='display:flex; align-items:center; gap: 10px;' align='center'>
-<img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/Postman%20White.png" width="100px" height="100px" />
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/1.png" width="100px" height="100px" />
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/2.png" width="100px" height="100px" />
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/3.png" width="100px" height="100px" />
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/4.png" width="100px" height="100px" />
-  <img src="https://raw.githubusercontent.com/GSSoC24/Postman-Challenge/main/docs/assets/5.png" width="100px" height="100px" />
-</div>
 
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=harshcodesit&theme=react-dark&true&hide_border=true" />
-</div>
 
-<div align="center">
-  
- ![gitartwork](gitartwork.svg)
- 
-</div>
 
