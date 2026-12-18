@@ -12,7 +12,7 @@
 
 - 📫 Reach me at **harshwardhan9352@gmail.com**
 
-- ⚡ **I do think out of the box**
+- ⚡ **I think out of the box**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
