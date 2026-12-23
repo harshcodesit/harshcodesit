@@ -20558,23 +20558,6 @@
       "locked": false,
       "visible": true,
       "zIndex": 9
-    },
-    {
-      "instanceId": "widget_48f3cc0d-9534-4ae7-bfa9-774e6a344759",
-      "widgetId": "contribution-snake",
-      "name": "Contribution-snake Widget",
-      "position": {
-        "x": 0,
-        "y": 978
-      },
-      "size": {
-        "width": 800,
-        "height": 250
-      },
-      "config": {},
-      "locked": false,
-      "visible": true,
-      "zIndex": 10
     }
   ],
   "globalStyles": {
