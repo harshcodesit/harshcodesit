@@ -2,7 +2,7 @@
 <!-- ![Mario Pixel Art Banner](./assets/pixel.gif) -->
 <p align="center">
   <img
-    src="./assets/pixel.gif"
+    src="./assets/pixel-jeff-mario.gif"
     alt="Mario Pixel Art Banner"
     width="100%"
     height="400"
