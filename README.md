@@ -1,11 +1,11 @@
 <!-- MARIO PIXEL ART BANNER -->
-
+<!-- ![Mario Pixel Art Banner](./assets/pixel.gif) -->
 <p align="center">
   <img
     src="./assets/pixel.gif"
     alt="Mario Pixel Art Banner"
     width="100%"
-    height="380"
+    height="400"
   />
 </p>
 <!-- GITASCII PROFILE -->
