@@ -1,6 +1,13 @@
 <!-- MARIO PIXEL ART BANNER -->
 
-![Mario Pixel Art Banner](./assets/pixel-jeff-mario.gif)
+<!-- <p align="center">
+  <img
+    src="./assets/pixel-jeff-mario.gif"
+    alt="Mario Pixel Art Banner"
+    width="100%"
+    height="380"
+  />
+</p> -->
 <!-- GITASCII PROFILE -->
 
 
